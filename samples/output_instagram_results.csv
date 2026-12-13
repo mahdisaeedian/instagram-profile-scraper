@@ -1,0 +1,4 @@
+username,page_name,followers,following,posts,followers_num,posts_num,bio,is_clothing,keywords
+example_boutique_1,Example Boutique,12.4K,310,845,12400,845,Evening dresses made to order,True,dress; evening
+example_boutique_2,Example Store,"3,120",77,"1,019",3120,1019,Handmade accessories,False,
+example_tailor_3,Example Tailor,980,45,210,980,210,Bespoke suits and alterations,True,tailor
