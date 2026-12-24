@@ -1,5 +1,7 @@
 # Instagram profile scraper
 
+**Author:** [Mahdi Saeedian](https://github.com/mahdisaeedian)
+
 Two small tools for market research on Instagram shops:
 
 1. `id_finder.py` searches Google for Instagram pages that match your keywords and collects their usernames.
