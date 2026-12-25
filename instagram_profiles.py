@@ -283,6 +283,13 @@ def main():
     # Check environment
     check_environment()
 
+    # Login details come from the environment and are never stored in the code
+    login_name = os.environ.get("INSTAGRAM_USERNAME")
+    login_password = os.environ.get("INSTAGRAM_PASSWORD")
+    if not login_name or not login_password:
+        print("Set INSTAGRAM_USERNAME and INSTAGRAM_PASSWORD before running. See README.")
+        sys.exit(1)
+
     # Initialize Safari driver
     try:
         options = Options()
@@ -319,8 +326,8 @@ def main():
             return
 
         try:
-            driver.find_element(By.NAME, "username").send_keys("REDACTED")
-            driver.find_element(By.NAME, "password").send_keys("REDACTED")
+            driver.find_element(By.NAME, "username").send_keys(login_name)
+            driver.find_element(By.NAME, "password").send_keys(login_password)
             driver.find_element(By.XPATH, "//button[@type='submit']").click()
             time.sleep(5)
 

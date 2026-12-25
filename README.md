@@ -7,7 +7,7 @@ Two small tools for market research on Instagram shops:
 1. `id_finder.py` searches Google for Instagram pages that match your keywords and collects their usernames.
 2. `instagram_profiles.py` opens each public profile in a real Chrome window and records page name, followers, following, number of posts and bio, flags pages that look like clothing shops, and notes the suggested accounts.
 
-It reads only what any visitor can see on a public profile and does not log in.
+`instagram_profiles.py` signs in with an Instagram account that you provide, then reads public profile pages. Automated visits can get an account suspended, so do not use one you care about.
 
 ## What is in this repository
 
@@ -24,6 +24,8 @@ It reads only what any visitor can see on a public profile and does not log in.
 - Python 3.10 or newer
 - Install the packages: `pip install -r requirements.txt`
 - Google Chrome (Selenium Manager downloads the matching driver automatically)
+- For `instagram_profiles.py`, your Instagram login as environment variables. The script does not store them:
+  `export INSTAGRAM_USERNAME='your username'` and `export INSTAGRAM_PASSWORD='your password'`
 
 ## Input data and where to get it
 
